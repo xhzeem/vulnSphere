@@ -3,7 +3,7 @@ import base64
 import mimetypes
 from django.conf import settings
 from django.core.files.base import ContentFile
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from io import BytesIO
 from .models import GeneratedReport, Project, Company
 import re
